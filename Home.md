@@ -1,11 +1,11 @@
 Welcome to the CMPUT401-RunWith-IT wiki!
 
-Glossary:
+## Glossary:
 
-Metrics: these are collected signal data from the simulation or production system
+## Metrics: these are collected signal data from the simulation or production system
 
 
-User stories: 
+## User stories: 
 
 1. A user opens Grafana and begins looking at their favorite graph
 2. They want to search for correlated patterns in other graphs for the same timeframe so they press the search button located near the graph

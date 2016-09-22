@@ -16,7 +16,8 @@ User stories:
 
 1. a user marks failure times on a metric graph
 2. taking several (or all) metrics into consideration for a set timeframe before the failure, correlate that set of patters to other times where a set of metrics display the same failure pattern.
-3. these resulting times of probable failure are displayed to the user
+3. these resulting times of probable failure are displayed to the user.
+
 ====
 
 1. a user wants to see indications of system backlogging (which might indicate failure)

@@ -22,15 +22,14 @@
 ====
 | **Use Case ID:** | UC 1.1 |
 | --- | --- |
-| **Use Case Name:** |   |
+| **Use Case Name:** | Metric Failure |
 | **Relates to:** ||
 | **Actors:** | User |
-| **Goal:** |  |
+| **Goal:** | To show user correlation of defined prefailure with other metrics showing similar signs for this failure |
 | **Trigger:** | Button press |
-| **Preconditions:** |  |
-| **Postconditions:** |  |
-| **Normal Flow:** | 1.  &nbsp; <br> 2.  &nbsp; <br> 3.  &nbsp; <br> 
-|**Alternative Flows:**| 1a.   <br>1.  &nbsp;|
+| **Preconditions:** | User selects metrics before prefailure |
+| **Postconditions:** | User is given predictions on probable cause for failure in grafana or new window |
+| **Normal Flow:** | 1. User selects option for identification of why metric failed &nbsp; <br> 2. metric data to be examined for failure is selected by user &nbsp; <br> 3. User is given display of possible/probable cause for failure.  &nbsp; <br> |
 
 1. A user marks failure times on a metric graph in Grafana
 2. Take all user defined metrics into consideration for a set time frame before the failure, correlate that set of patterns to other times where a set of metrics display the same failure pattern.

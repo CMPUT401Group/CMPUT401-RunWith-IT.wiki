@@ -37,7 +37,8 @@
 3. Resulting times of probable failure are displayed to the user on Grafana.
 
 ====
-
+| **Use Case ID:** | UC 1.1 |
+| --- | --- |
 | **Use Case Name:** |   |
 | **Relates to:** ||
 | **Actors:** | User |
@@ -52,7 +53,8 @@
 2. There is an option to display metrics where the mean value is significantly deviating from the mean value of that signal for that time of day. ***We don't know if time of day is relevant to the data, just that there should be a pattern to the usage.***
 
 ====
-
+| **Use Case ID:** | UC 1.1 |
+| --- | --- |
 | **Use Case Name:** |   |
 | **Relates to:** ||
 | **Actors:** | User |
@@ -68,7 +70,8 @@
 3. User is shown results in grafana that display probable causes of resource exhaustion by comparing intersections from system backlog, and failure metrics.
 
 ====
-
+| **Use Case ID:** | UC 1.1 |
+| --- | --- |
 | **Use Case Name:** |   |
 | **Relates to:** ||
 | **Actors:** | User |

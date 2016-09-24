@@ -115,7 +115,7 @@
 | **Normal Flow:** | 1. User selects sidebar option  &nbsp; <br> 2. User selects data to be analyzed from grafana graphs  &nbsp; <br> 3. User waits  &nbsp; <br> 4. User is given back a graph of points that deviated from the historical norm &nbsp; <br> 
 |**Alternative Flows:**| |
 
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_5.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_5_start.png?raw=true )
 ![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_5_results.png?raw=true )
 ====
 

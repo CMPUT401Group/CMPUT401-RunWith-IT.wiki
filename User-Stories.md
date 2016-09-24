@@ -69,7 +69,7 @@
 | **Normal Flow:** | 1. User presses button next to metric to be analyized  &nbsp; <br> 2. User waits  &nbsp; <br> 3. User is given results indicating points of potential failure &nbsp; <br> |
 |**Alternative Flows:**| |
 ![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_3.png?raw=true )
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_3_results.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_3_reults.png?raw=true )
 ====
 ****
 ====

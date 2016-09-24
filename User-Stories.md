@@ -52,8 +52,8 @@
 | **Normal Flow:** | 1. User selects option for identification of why metric failed &nbsp; <br> 2. metric data to be examined for failure is selected by user &nbsp; <br> 3. User is given display of possible/probable cause for future failure.  &nbsp; <br> |
 
 
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story2.png?raw=true )
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story2_results.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_2.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_2_results.png?raw=true )
 ====
 ****
 ====
@@ -68,8 +68,8 @@
 | **Postconditions:** | User is given estimations of when backlogging will cause or when failure will occur |
 | **Normal Flow:** | 1. User presses button next to metric to be analyized  &nbsp; <br> 2. User waits  &nbsp; <br> 3. User is given results indicating points of potential failure &nbsp; <br> |
 |**Alternative Flows:**| |
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story3.png?raw=true )
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story3_results.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_3.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_3_results.png?raw=true )
 ====
 ****
 ====
@@ -85,8 +85,8 @@
 | **Normal Flow:** | 1. User selects resource to analyze  &nbsp; <br> 2. User waits &nbsp; <br> 3. Graphs of peak utilization of selected resource is shown in results  &nbsp; <br> 
 |**Alternative Flows:**| 1a. User selects another resource  <br>1. User waits &nbsp; <br> 2. User is given graphs of the alternative resources selected  &nbsp;|
 
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story4.png?raw=true )
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story4_results.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_4.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_4_results.png?raw=true )
 ====
 
 | **Use Case ID:** | UC 1.3.1 |
@@ -115,8 +115,8 @@
 | **Normal Flow:** | 1. User selects sidebar option  &nbsp; <br> 2. User selects data to be analyzed from grafana graphs  &nbsp; <br> 3. User waits  &nbsp; <br> 4. User is given back a graph of points that deviated from the historical norm &nbsp; <br> 
 |**Alternative Flows:**| |
 
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story5.png?raw=true )
-![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story5_results.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_5.png?raw=true )
+![](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_5_results.png?raw=true )
 ====
 
 | **Use Case ID:** | UC 1.4.1 |

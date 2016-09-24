@@ -37,7 +37,7 @@
 |**Alternative Flows:**| |
 ![CMPUT401-RunWith-IT/story_start.png](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_start.png?raw=true)
 ![CMPUT401-RunWith-IT/story_wait.png](](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_wait.png?raw=true )
-![CMPUT401-RunWith-IT/story_results.png](CMPUT401-RunWith-IT/story_results.png )
+![CMPUT401-RunWith-IT/story_results.png](](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_results.png?raw=true )
 ****
 ====
 | **Use Case ID:** | UC 1.1 |

@@ -52,35 +52,44 @@
 
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
-| **Use Case Name:** |   |
+| **Use Case Name:** | Metric Backlogging |
 | **Relates to:** ||
 | **Actors:** | User |
-| **Goal:** |  |
+| **Goal:** | Find metrics that deviate from a mean |
 | **Trigger:** | Button press |
-| **Preconditions:** |  |
-| **Postconditions:** |  |
-| **Normal Flow:** | 1.  &nbsp; <br> 2.  &nbsp; <br> 3.  &nbsp; <br> 
-|**Alternative Flows:**| 1a.   <br>1.  &nbsp;|
+| **Preconditions:** | User must select metrics for backlog analysis |
+| **Postconditions:** | User is given estimations of when backlogging will cause or when failure will occur |
+| **Normal Flow:** | 1. User presses button next to metric to be analyized  &nbsp; <br> 2. User waits  &nbsp; <br> 3. User is given results indicating points of potential failure &nbsp; <br> |
+|**Alternative Flows:**| |
 
 ****
 
 | **Use Case ID:** | UC 1.3 |
 | --- | --- |
-| **Use Case Name:** |   |
+| **Use Case Name:** | Resource Usage Analysis |
 | **Relates to:** ||
 | **Actors:** | User |
-| **Goal:** |  |
-| **Trigger:** | Button press |
-| **Preconditions:** |  |
-| **Postconditions:** |  |
-| **Normal Flow:** | 1.  &nbsp; <br> 2.  &nbsp; <br> 3.  &nbsp; <br> 
-|**Alternative Flows:**| 1a.   <br>1.  &nbsp;|
-
-1. User wants to find a point of failure in hardware and other resource exhaustion sources (Where CPU, RAM, network, etc. are running at maximal levels for an extended period).
-2. User selects option to find these points of failure
-3. User is shown results in grafana that display probable causes of resource exhaustion by comparing intersections from system backlog, and failure metrics.
+| **Goal:** | To find areas or times in which resources are in peak periods for an extended amount of time |
+| **Trigger:** | User sidebar option |
+| **Preconditions:** | User selects which resource to analyze  |
+| **Postconditions:** | User is given graphs of times when resource use is most frequent |
+| **Normal Flow:** | 1. User selects resource to analyze  &nbsp; <br> 2. User waits &nbsp; <br> 3. Graphs of peak utilization of selected resource is shown in results  &nbsp; <br> 
+|**Alternative Flows:**| 1a. User selects another resource  <br>1. User waits &nbsp; <br> 2. User is given graphs of the alternative resources selected  &nbsp;|
 
 ====
+
+| **Use Case ID:** | UC 1.3.1 |
+| --- | --- |
+| **Use Case Name:** | Resource Usage Analysis Intersections |
+| **Relates to:** | UC 1.2, UC 1.3|
+| **Actors:** | User |
+| **Goal:** | To find areas or times in which peak periods for resources intersect with failures or backlogging events|
+| **Trigger:** | User sidebar option |
+| **Preconditions:** | User selects which resource to analyze  |
+| **Postconditions:** | User is given side by side graphs of times when high resource use intersects with previously recorded failure or backlog events|
+| **Normal Flow:** | 1. User selects resource to analyze  &nbsp; <br> 2. User waits &nbsp; <br> 3. Graphs of peak utilization of selected resource and failure intersections are shown  &nbsp; <br> 
+|**Alternative Flows:**| 1a. User selects another resource  <br>1. User waits &nbsp; <br> 2. User is given graphs of the alternative resources selected along with its intersections &nbsp;|
+****
 | **Use Case ID:** | UC 1.4 |
 | --- | --- |
 | **Use Case Name:** |   |
@@ -116,3 +125,9 @@
 
 1. User wants to see indications of system backlogging (which might indicate failure)
 2. There is an option to display metrics where the mean value is significantly deviating from the mean value of that signal for that time of day. ***We don't know if time of day is relevant to the data, just that there should be a pattern to the usage.***
+
+*User Story 1.3 -> 1.3.1*
+
+1. User wants to find a point of failure in hardware and other resource exhaustion sources (Where CPU, RAM, network, etc. are running at maximal levels for an extended period).
+2. User selects option to find these points of failure
+3. User is shown results in grafana that display probable causes of resource exhaustion by comparing intersections from system backlog, and failure metrics.

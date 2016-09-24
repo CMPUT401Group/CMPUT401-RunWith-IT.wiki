@@ -1,6 +1,5 @@
 ## User stories: 
-
-
+====
 | **Use Case ID:** | UC 1.0 |
 | --- | --- |
 | **Use Case Name:** | Co-variance of metrics  |
@@ -12,9 +11,7 @@
 | **Postconditions:** | User is given a results page that returns the correlated metrics  |
 | **Normal Flow:** | 1. User clicks on button located near the metric graph of interest &nbsp; <br> 2. User waits &nbsp; <br> 3. User is sent to a results page and is given desired correlative data &nbsp; <br> 
 |**Alternative Flows:**||
-
-
-
+====
 | **Use Case ID:** | UC 1.0.1 |
 | --- | --- |
 | **Use Case Name:** | Co-variance of metrics with co-variance sort |
@@ -26,7 +23,7 @@
 | **Postconditions:** | User is given a results page that returns the correlated metrics from most to least or least to most correlated. |
 | **Normal Flow:** | 1. User clicks on button located near the metric graph of interest &nbsp; <br> 2. User waits &nbsp; <br> 3. User is sent to a results page and is given desired correlative data with ability to organize it from most to least correlated &nbsp; <br> 
 |**Alternative Flows:**| |
-
+====
 | **Use Case ID:** | UC 1.0.2 |
 | --- | --- |
 | **Use Case Name:** | Pair graphs representation of co-varying data metrics  |
@@ -39,12 +36,7 @@
 | **Normal Flow:** | 1. User clicks on sidebar option  &nbsp; <br> 2. User selects the button near the metric graph of interest &nbsp; <br> 3. User waits &nbsp; <br>  4. User is given results page and desired correlative data shown as pairs of graphs with ability to organize it from most to least correlated &nbsp; <br> 
 |**Alternative Flows:**| |
 
-1. A user opens Grafana and begins looking at their favorite graph
-2. They want to search for correlated patterns in other graphs for the same time frame so they press the search button located near the graph
-3. A Search results page is returned ranking the other recorded metrics from most to least correlated (ensuring that inversely correlated is also counted)
-4. There is a more general option for this on the sidebar which allows the correlation search to be completed showing pairs of graphs ranked most to least correlated rather than searching with a particular metric
-
-====
+****
 | **Use Case ID:** | UC 1.1 |
 | --- | --- |
 | **Use Case Name:** | Metric Failure |
@@ -56,11 +48,8 @@
 | **Postconditions:** | User is given predictions for future failures in grafana or new window |
 | **Normal Flow:** | 1. User selects option for identification of why metric failed &nbsp; <br> 2. metric data to be examined for failure is selected by user &nbsp; <br> 3. User is given display of possible/probable cause for future failure.  &nbsp; <br> |
 
-1. A user marks failure times on a metric graph in Grafana
-2. Take all user defined metrics into consideration for a set time frame before the failure, correlate that set of patterns to other times where a set of metrics display the same failure pattern.
-3. Resulting times of probable failure are displayed to the user on Grafana.
+****
 
-====
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
 | **Use Case Name:** |   |
@@ -73,10 +62,8 @@
 | **Normal Flow:** | 1.  &nbsp; <br> 2.  &nbsp; <br> 3.  &nbsp; <br> 
 |**Alternative Flows:**| 1a.   <br>1.  &nbsp;|
 
-1. User wants to see indications of system backlogging (which might indicate failure)
-2. There is an option to display metrics where the mean value is significantly deviating from the mean value of that signal for that time of day. ***We don't know if time of day is relevant to the data, just that there should be a pattern to the usage.***
+****
 
-====
 | **Use Case ID:** | UC 1.3 |
 | --- | --- |
 | **Use Case Name:** |   |
@@ -110,3 +97,22 @@
 2. User selects option to be able to look up historical data that deviates from the norm with past data of up to however long the data is stored, which is then displayed as a graph in grafana. ***Deviations will likely need to have more correlative data than one month to likely be statistically significant*** 
 
 ====
+****
+*User Story 1.0 -> 1.0.2*
+
+1. A user opens Grafana and begins looking at their favorite graph
+2. They want to search for correlated patterns in other graphs for the same time frame so they press the search button located near the graph
+3. A Search results page is returned ranking the other recorded metrics from most to least correlated (ensuring that inversely correlated is also counted)
+4. There is a more general option for this on the sidebar which allows the correlation search to be completed showing pairs of graphs ranked most to least correlated rather than searching with a particular metric.
+
+====
+*User Story 1.1*
+
+1. A user marks failure times on a metric graph in Grafana
+2. Take all user defined metrics into consideration for a set time frame before the failure, correlate that set of patterns to other times where a set of metrics display the same failure pattern.
+3. Resulting times of probable failure are displayed to the user on Grafana.
+
+*User Story 1.2*
+
+1. User wants to see indications of system backlogging (which might indicate failure)
+2. There is an option to display metrics where the mean value is significantly deviating from the mean value of that signal for that time of day. ***We don't know if time of day is relevant to the data, just that there should be a pattern to the usage.***

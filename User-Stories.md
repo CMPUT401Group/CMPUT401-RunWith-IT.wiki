@@ -1,5 +1,5 @@
 ## User stories: 
-====
+=====
 | **Use Case ID:** | UC 1.0 |
 | --- | --- |
 | **Use Case Name:** | Co-variance of metrics  |
@@ -37,6 +37,7 @@
 |**Alternative Flows:**| |
 
 ****
+====
 | **Use Case ID:** | UC 1.1 |
 | --- | --- |
 | **Use Case Name:** | Metric Failure |
@@ -47,9 +48,9 @@
 | **Preconditions:** | User selects metrics before prefailure |
 | **Postconditions:** | User is given predictions for future failures in grafana or new window |
 | **Normal Flow:** | 1. User selects option for identification of why metric failed &nbsp; <br> 2. metric data to be examined for failure is selected by user &nbsp; <br> 3. User is given display of possible/probable cause for future failure.  &nbsp; <br> |
-
+====
 ****
-
+====
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
 | **Use Case Name:** | Metric Backlogging |
@@ -61,9 +62,9 @@
 | **Postconditions:** | User is given estimations of when backlogging will cause or when failure will occur |
 | **Normal Flow:** | 1. User presses button next to metric to be analyized  &nbsp; <br> 2. User waits  &nbsp; <br> 3. User is given results indicating points of potential failure &nbsp; <br> |
 |**Alternative Flows:**| |
-
+====
 ****
-
+====
 | **Use Case ID:** | UC 1.3 |
 | --- | --- |
 | **Use Case Name:** | Resource Usage Analysis |
@@ -89,7 +90,9 @@
 | **Postconditions:** | User is given side by side graphs of times when high resource use intersects with previously recorded failure or backlog events|
 | **Normal Flow:** | 1. User selects resource to analyze  &nbsp; <br> 2. User waits &nbsp; <br> 3. Graphs of peak utilization of selected resource and failure intersections are shown  &nbsp; <br> 
 |**Alternative Flows:**| 1a. User selects another resource  <br>1. User waits &nbsp; <br> 2. User is given graphs of the alternative resources selected along with its intersections &nbsp;|
+====
 ****
+====
 | **Use Case ID:** | UC 1.4 |
 | --- | --- |
 | **Use Case Name:** | Deviation Metrics |

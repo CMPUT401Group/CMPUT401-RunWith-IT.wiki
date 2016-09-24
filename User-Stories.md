@@ -35,7 +35,9 @@
 | **Postconditions:** | User is given a results page that returns paired graphs that have correlated metrics from most to least correlated. |
 | **Normal Flow:** | 1. User clicks on sidebar option  &nbsp; <br> 2. User selects the button near the metric graph of interest &nbsp; <br> 3. User waits &nbsp; <br>  4. User is given results page and desired correlative data shown as pairs of graphs with ability to organize it from most to least correlated &nbsp; <br> 
 |**Alternative Flows:**| |
-
+![](CMPUT401-RunWith-IT/story.png )
+![](CMPUT401-RunWith-IT/story_wait.png )
+![](CMPUT401-RunWith-IT/story_results.png )
 ****
 ====
 | **Use Case ID:** | UC 1.1 |
@@ -48,6 +50,10 @@
 | **Preconditions:** | User selects metrics before prefailure |
 | **Postconditions:** | User is given predictions for future failures in grafana or new window |
 | **Normal Flow:** | 1. User selects option for identification of why metric failed &nbsp; <br> 2. metric data to be examined for failure is selected by user &nbsp; <br> 3. User is given display of possible/probable cause for future failure.  &nbsp; <br> |
+
+
+![](CMPUT401-RunWith-IT/story2.png )
+![](CMPUT401-RunWith-IT/story2_resul.png )
 ====
 ****
 ====
@@ -62,6 +68,8 @@
 | **Postconditions:** | User is given estimations of when backlogging will cause or when failure will occur |
 | **Normal Flow:** | 1. User presses button next to metric to be analyized  &nbsp; <br> 2. User waits  &nbsp; <br> 3. User is given results indicating points of potential failure &nbsp; <br> |
 |**Alternative Flows:**| |
+![](CMPUT401-RunWith-IT/story3.png )
+![](CMPUT401-RunWith-IT/story3_results.png )
 ====
 ****
 ====
@@ -77,6 +85,8 @@
 | **Normal Flow:** | 1. User selects resource to analyze  &nbsp; <br> 2. User waits &nbsp; <br> 3. Graphs of peak utilization of selected resource is shown in results  &nbsp; <br> 
 |**Alternative Flows:**| 1a. User selects another resource  <br>1. User waits &nbsp; <br> 2. User is given graphs of the alternative resources selected  &nbsp;|
 
+![](CMPUT401-RunWith-IT/story4.png )
+![](CMPUT401-RunWith-IT/story4_results.png )
 ====
 
 | **Use Case ID:** | UC 1.3.1 |
@@ -105,6 +115,8 @@
 | **Normal Flow:** | 1. User selects sidebar option  &nbsp; <br> 2. User selects data to be analyzed from grafana graphs  &nbsp; <br> 3. User waits  &nbsp; <br> 4. User is given back a graph of points that deviated from the historical norm &nbsp; <br> 
 |**Alternative Flows:**| |
 
+![](CMPUT401-RunWith-IT/story5.png )
+![](CMPUT401-RunWith-IT/story5_results.png )
 ====
 
 | **Use Case ID:** | UC 1.4.1 |

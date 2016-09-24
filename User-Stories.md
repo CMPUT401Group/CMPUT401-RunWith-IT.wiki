@@ -92,18 +92,29 @@
 ****
 | **Use Case ID:** | UC 1.4 |
 | --- | --- |
-| **Use Case Name:** |   |
+| **Use Case Name:** | Deviation Metrics |
 | **Relates to:** ||
 | **Actors:** | User |
-| **Goal:** |  |
-| **Trigger:** | Button press |
-| **Preconditions:** |  |
-| **Postconditions:** |  |
-| **Normal Flow:** | 1.  &nbsp; <br> 2.  &nbsp; <br> 3.  &nbsp; <br> 
-|**Alternative Flows:**| 1a.   <br>1.  &nbsp;|
+| **Goal:** | To find metrics in which current value(s) deviate from a default historical average for a given set of data  |
+| **Trigger:** | Sidebar option |
+| **Preconditions:** | User must select sidebar option and set of metrics to analyze |
+| **Postconditions:** | User is given graph that indicates times where points in the metrics deviated from average |
+| **Normal Flow:** | 1. User selects sidebar option  &nbsp; <br> 2. User selects data to be analyzed from grafana graphs  &nbsp; <br> 3. User waits  &nbsp; <br> 4. User is given back a graph of points that deviated from the historical norm &nbsp; <br> 
+|**Alternative Flows:**| |
 
-1. User wants to find deviations from a set of metrics or a single metric
-2. User selects option to be able to look up historical data that deviates from the norm with past data of up to however long the data is stored, which is then displayed as a graph in grafana. ***Deviations will likely need to have more correlative data than one month to likely be statistically significant*** 
+====
+
+| **Use Case ID:** | UC 1.4.1 |
+| --- | --- |
+| **Use Case Name:** | Customizable Deviation Metrics |
+| **Relates to:** |UC 1.4|
+| **Actors:** | User |
+| **Goal:** | To find metrics in which current value(s) deviate from a customized time frame average for a given set of data  |
+| **Trigger:** | Sidebar option |
+| **Preconditions:** | User must select sidebar option, set of metrics to analyze and length of past data |
+| **Postconditions:** | User is given graph that indicates times where points in the metrics deviated from average |
+| **Normal Flow:** | 1. User selects sidebar option  &nbsp; <br> 2. User selects data to be analyzed from grafana graphs  &nbsp; <br> 3. User chooses historical time frame  &nbsp; <br> 4. User waits &nbsp; <br>  5. User is given back a graph of points that deviated from customized historical norm &nbsp; <br> 
+|**Alternative Flows:**| |
 
 ====
 ****
@@ -131,3 +142,8 @@
 1. User wants to find a point of failure in hardware and other resource exhaustion sources (Where CPU, RAM, network, etc. are running at maximal levels for an extended period).
 2. User selects option to find these points of failure
 3. User is shown results in grafana that display probable causes of resource exhaustion by comparing intersections from system backlog, and failure metrics.
+
+*User Story 1.4 -> 1.4.1*
+
+1. User wants to find deviations from a set of metrics or a single metric
+2. User selects option to be able to look up historical data that deviates from the norm with past data of up to however long the data is stored, which is then displayed as a graph in grafana. ***Deviations will likely need to have more correlative data than one month to likely be statistically significant*** 

@@ -6,13 +6,38 @@
 | **Use Case Name:** | Co-variance of metrics  |
 | **Relates to:** ||
 | **Actors:** | User |
-| **Goal:** | To display metric data that covaries with data selected by user |
+| **Goal:** | To display metric data that positively and negatively co-varies with met selected by user |
 | **Trigger:** | Button press |
 | **Preconditions:** | User knows what metric data to select  |
-| **Postconditions:** | User is given a results page that returns the correlated metrics from most to least correlated. Also included are inversely correlated metrics. |
+| **Postconditions:** | User is given a results page that returns the correlated metrics  |
 | **Normal Flow:** | 1. User clicks on button located near the metric graph of interest &nbsp; <br> 2. User waits &nbsp; <br> 3. User is sent to a results page and is given desired correlative data &nbsp; <br> 
-|**Alternative Flows:**| 1a. User can select a more general option on sidebar  <br>1. allows the correlation to be shown as pairs of graphs with similar ranking but with no particular metric &nbsp;|
+|**Alternative Flows:**||
 
+
+
+| **Use Case ID:** | UC 1.0.1 |
+| --- | --- |
+| **Use Case Name:** | Co-variance of metrics with co-variance sort |
+| **Relates to:** | UC 1.0 |
+| **Actors:** | User |
+| **Goal:** | User to be able sort co-varying metric data in an ordered fashion|
+| **Trigger:** | Button press |
+| **Preconditions:** | User knows what metric data to select  |
+| **Postconditions:** | User is given a results page that returns the correlated metrics from most to least or least to most correlated. |
+| **Normal Flow:** | 1. User clicks on button located near the metric graph of interest &nbsp; <br> 2. User waits &nbsp; <br> 3. User is sent to a results page and is given desired correlative data with ability to organize it from most to least correlated &nbsp; <br> 
+|**Alternative Flows:**| |
+
+| **Use Case ID:** | UC 1.0.2 |
+| --- | --- |
+| **Use Case Name:** | Pair graphs representation of co-varying data metrics  |
+| **Relates to:** | UC 1.0 |
+| **Actors:** | User |
+| **Goal:** | To display metric data that co-varies with data selected by user in a ordered fashion with pair graphs|
+| **Trigger:** | Side bar option |
+| **Preconditions:** | User knows what metric data to select  |
+| **Postconditions:** | User is given a results page that returns paired graphs that have correlated metrics from most to least correlated. |
+| **Normal Flow:** | 1. User clicks on sidebar option  &nbsp; <br> 2. User selects the button near the metric graph of interest &nbsp; <br> 3. User waits &nbsp; <br>  4. User is given results page and desired correlative data shown as pairs of graphs with ability to organize it from most to least correlated &nbsp; <br> 
+|**Alternative Flows:**| |
 
 1. A user opens Grafana and begins looking at their favorite graph
 2. They want to search for correlated patterns in other graphs for the same time frame so they press the search button located near the graph

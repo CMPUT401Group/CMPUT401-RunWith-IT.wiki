@@ -60,7 +60,7 @@
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
 | **Use Case Name:** | Metric Backlogging |
-| **Relates to:** ||
+| **Relates to:** |Use Case 1.1.0|
 | **Actors:** | User |
 | **Goal:** | Find metrics that deviate from a mean |
 | **Trigger:** | Button press |

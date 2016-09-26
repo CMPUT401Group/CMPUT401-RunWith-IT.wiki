@@ -10,6 +10,6 @@
 ### [Use Case 1.0](https://github.com/CMPUT401Group/CMPUT401-RunWith-IT/wiki/User-Stories) - System Level
 ![Use Case 1.0 - System Level](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/uc-1.0-sys-lvl.png)
 ### [Use Case 1.0](https://github.com/CMPUT401Group/CMPUT401-RunWith-IT/wiki/User-Stories) - System Level
-![Use Case 1.0 - System Level](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/uc-1.1-sys-lvl.png)
+![Use Case 1.1 - System Level](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/uc-1.1-sys-lvl.png)
 ### [Use Case 1.0](https://github.com/CMPUT401Group/CMPUT401-RunWith-IT/wiki/User-Stories) - System Level
-![Use Case 1.0 - System Level](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/uc-1.4-sys-lvl.png)
+![Use Case 1.4 - System Level](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/uc-1.4-sys-lvl.png)

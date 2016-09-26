@@ -14,7 +14,9 @@ The logical model below represents the **AnalyticEngine** component in the _Comp
 
 ![Logical Diagram - Analytic Server](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/Logical-Diagram-Analytic-Server.png)
 
-## Core Dynamic Behaviour
+## Core Dynamic Behavior
+The sequence diagrams below represents system level behavior of [use cases](https://github.com/CMPUT401Group/CMPUT401-RunWith-IT/wiki/User-Stories). The sequence diagram for Use Case 1.2 and Use Case 1.3 are omitted since they are of very similar workflow to Use Case 1.1, but is too low level for current stage of the project. They involve breaking up some _object life line_ in which we just don't want to anticipate yet. 
+
 ### [Use Case 1.0](https://github.com/CMPUT401Group/CMPUT401-RunWith-IT/wiki/User-Stories) - System Level
 ![Use Case 1.0 - System Level](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/uc-1.0-sys-lvl.png)
 ### [Use Case 1.1](https://github.com/CMPUT401Group/CMPUT401-RunWith-IT/wiki/User-Stories) - System Level

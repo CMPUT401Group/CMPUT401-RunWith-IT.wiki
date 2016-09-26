@@ -7,3 +7,5 @@
 ![Logical Diagram - Analytic Server](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/Logical-Diagram-Analytic-Server.png)
 
 ## Core Dynamic Behaviour
+### [Use Case 1.0](https://github.com/CMPUT401Group/CMPUT401-RunWith-IT/wiki/User-Stories) - System Level
+![Use Case 1.0 - System Level](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/uc-1.0-sys-lvl.png)

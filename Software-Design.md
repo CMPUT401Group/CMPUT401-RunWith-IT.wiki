@@ -8,7 +8,9 @@ This logical model is for the front end, meaning it will reside on the browser. 
 
 ![Logical Diagram - Client(Browser)](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/Logical-Diagram-Front-End.png)
 
-The logical model represents the **AnalyticEngine** component in the _Component Diagram_ above. **AnalyticEngine** class represents the logic of the whole application. It takes request from **AnalyticRouter**. **AnalyticRouter** is the module responsible for talking to the client (note client also have it's own **AnalyticRouter**, which is different). As discussed in _Component Diagram_ above, **StatisticsEngine** is a place holder for the anticipated statistic module that will be integrated later.
+***
+
+The logical model below represents the **AnalyticEngine** component in the _Component Diagram_ above. **AnalyticEngine** class represents the logic of the whole application. It takes request from **AnalyticRouter**. **AnalyticRouter** is the module responsible for talking to the client (note client also have it's own **AnalyticRouter**, which is different). As discussed in _Component Diagram_ above, **StatisticsEngine** is a place holder for the anticipated statistic module that will be integrated later.
 
 ![Logical Diagram - Analytic Server](https://raw.githubusercontent.com/CMPUT401Group/CMPUT401-RunWith-IT/software-design-documents/Logical-Diagram-Analytic-Server.png)
 

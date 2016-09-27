@@ -1,3 +1,5 @@
+## Work in progress...
+
 ## User stories: 
 =====
 | **Use Case ID:** | UC 1.0 |
@@ -164,4 +166,11 @@
 2. User selects option to be able to look up historical data that deviates from the norm with past data of up to however long the data is stored, which is then displayed as a graph in grafana. ***Deviations will likely need to have more correlative data than one month to likely be statistically significant*** 
 
 
+**Added as of Sept 27th, post meeting**
+
 USER STORY IDEA: GEO-data, lat and long heat maps.
+
+*User Story 1.5 rule sets*
+
+1. users can enter relationships between correlation of metrics (Data base is able to differentiate different correlations)
+2. User can store or load these rules from a predefined file *WIP*

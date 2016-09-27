@@ -162,3 +162,6 @@
 
 1. User wants to find deviations from a set of metrics or a single metric
 2. User selects option to be able to look up historical data that deviates from the norm with past data of up to however long the data is stored, which is then displayed as a graph in grafana. ***Deviations will likely need to have more correlative data than one month to likely be statistically significant*** 
+
+
+USER STORY IDEA: GEO-data, lat and long heat maps.

@@ -152,7 +152,9 @@
 *User Story 1.2*
 
 1. User wants to see indications of system backlogging (which might indicate failure)
-2. There is an option to display metrics where the mean value is significantly deviating from the mean value of that signal for that time of day. ***We don't know if time of day is relevant to the data, just that there should be a pattern to the usage.***
+2. There is an option to display metrics where the mean value is significantly deviating from the mean value of that signal from the last couple hours (have to work on timing) and rules metric for that particular dataset are being broken. ***We don't know if time of day is relevant to the data, just that there should be a pattern to the usage.*** 
+3. but otherwise indicate to user that if backlogging is from a heavy load or actual potential failure
+4. can also look for slight deviations or major deviations as well, like being able to choose the standard deviation level as well with respect to the time of metrics (Unsure of time thus far) (Potential split into two stories?)
 
 *User Story 1.3 -> 1.3.1*
 

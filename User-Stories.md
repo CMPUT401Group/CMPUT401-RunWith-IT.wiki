@@ -171,6 +171,9 @@
 **Added as of Sept 27th, post meeting**
 
 USER STORY IDEA: GEO-data, lat and long heat maps.
+1. User requests a heatmap for their data
+2. User is shown a pop-up window with a heatmap of their data
+
 
 *User Story 1.5 rule sets*
 

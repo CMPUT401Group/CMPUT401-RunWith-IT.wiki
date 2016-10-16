@@ -37,9 +37,7 @@
 | **Postconditions:** | User is given a results page that returns paired graphs that have correlated metrics from most to least correlated. |
 | **Normal Flow:** | 1. User clicks on sidebar option  &nbsp; <br> 2. User selects the button near the metric graph of interest &nbsp; <br> 3. User waits &nbsp; <br>  4. User is given results page and desired correlative data shown as pairs of graphs with ability to organize it from most to least correlated &nbsp; <br> 
 |**Alternative Flows:**| |
-![CMPUT401-RunWith-IT/story_start.png](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_start.png?raw=true)
-![CMPUT401-RunWith-IT/story_wait.png](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_wait.png?raw=true )
-![CMPUT401-RunWith-IT/story_results.png](/CMPUT401Group/CMPUT401-RunWith-IT/blob/master/story_results.png?raw=true )
+
 ****
 ====
 | **Use Case ID:** | UC 1.1 |

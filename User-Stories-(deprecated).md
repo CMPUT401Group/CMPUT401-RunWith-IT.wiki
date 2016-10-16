@@ -1,3 +1,12 @@
+****
+*User Story 1.0 -> 1.0.2*
+
+1. A user opens Grafana and begins looking at their favorite graph
+2. They want to search for correlated patterns in other graphs for the same time frame so they press the search button located near the graph
+3. A Search results page is returned ranking the other recorded metrics from most to least correlated (ensuring that inversely correlated is also counted)
+4. There is a more general option for this on the sidebar which allows the correlation search to be completed showing pairs of graphs ranked most to least correlated rather than searching with a particular metric.
+
+
 *User Story 1.1*
 
 1. A user marks failure times on a metric graph in Grafana

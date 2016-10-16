@@ -9,8 +9,3 @@ This project is using the following software:
 2. corrplot package a free and open source software, licensed under GPL.
 3. R-project for statistical analysis, licensed under GPL-3.
 4. Graphite, licensed under Apache 2.0.
-5. StatsD for statistical analysis if it will work (rather than R), licensed under a copy-left agreement
-
- 
-
-

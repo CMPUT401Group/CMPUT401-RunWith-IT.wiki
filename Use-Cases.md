@@ -1,6 +1,6 @@
 ## Work in progress...
 
-## User stories: 
+## Use-Cases: 
 =====
 | **Use Case ID:** | UC 1.0 |
 | --- | --- |

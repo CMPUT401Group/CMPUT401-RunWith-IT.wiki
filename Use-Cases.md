@@ -1,5 +1,3 @@
-## Work in progress...
-
 ## Use-Cases: 
 =====
 | **Use Case ID:** | UC 1.0 |
@@ -127,3 +125,30 @@
 |**Alternative Flows:**| |
 
 ====
+**Nice to haves**
+
+| **Use Case ID:** | UC 2.0 |
+| --- | --- |
+| **Use Case Name:** | Heatmapping  |
+| **Relates to:** ||
+| **Actors:** | User |
+| **Goal:** | To display where the metric data is being used in the world the most |
+| **Trigger:** | Button press |
+| **Preconditions:** | User knows what metric data to select  |
+| **Postconditions:** | User is given a results page that returns the heatmap  |
+| **Normal Flow:** | 1. User clicks on button located near the metric of interest &nbsp; <br> 2. User waits &nbsp; <br> 3. User is sent to a results page and is given a heatmap of metric &nbsp; <br> 
+|**Alternative Flows:**||
+
+---
+
+| **Use Case ID:** | UC 2.1 |
+| --- | --- |
+| **Use Case Name:** | Heatmapping  |
+| **Relates to:** ||
+| **Actors:** | User |
+| **Goal:** | For user to be able to load and save known correlations in the database |
+| **Trigger:** | Button press |
+| **Preconditions:** | User knows what metrics |
+| **Postconditions:** | User is able to load or save correlations |
+| **Normal Flow:** | 1. User clicks on button &nbsp; <br> 2. User given prompt to load or save data &nbsp; <br> 3. User clicks load <br> 4. User uploads data as a json or csv file is now usable by the database <br> 5. User is now able to use loaded file in the database &nbsp; <br> 
+|**Alternative Flows:**|1. User clicks on button &nbsp; <br> 2. User given prompt to load or save data &nbsp; <br> 3. User clicks the save <br> 4. User is given json or csv file of correlations &nbsp; <br>|

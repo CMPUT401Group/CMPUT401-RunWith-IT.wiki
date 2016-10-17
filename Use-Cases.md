@@ -143,7 +143,7 @@
 
 | **Use Case ID:** | UC 2.1 |
 | --- | --- |
-| **Use Case Name:** | Heatmapping  |
+| **Use Case Name:** | Load and Save Correlations |
 | **Relates to:** ||
 | **Actors:** | User |
 | **Goal:** | For user to be able to load and save known correlations in the database |

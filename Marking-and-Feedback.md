@@ -18,3 +18,18 @@ You only need either use-cases or user stories. Pick the one that you like bette
 Your GANTT chart is hard to follow. Use a software (or an online tool) to design your GANTT chart. That way you won’t have to write the whole thing on a white board again in order to update your plan.
 
 Provide a separate document that specifies your roles and assigned tasks.
+
+***
+
+## **Sprint 2 [95/100]**
+
+**Requirement [20/20]**
+
+**Software Design [20/20]**
+
+**UI Design [25/25]**
+
+**Code [15/15]**
+
+**Project Management [15/20]**
+* You still don't have a task assignment document. The Gantt chart doesn't show who's doing what.

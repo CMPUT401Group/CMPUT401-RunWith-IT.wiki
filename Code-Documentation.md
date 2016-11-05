@@ -1,1 +1,1 @@
-[Documentation can be found here](http://htmlpreview.github.com/?https://github.com/CMPUT401Group/analytic-engine/blob/master/out/index.html)
+[Documentation can be found here](http://htmlpreview.github.com/?https://github.com/CMPUT401Group/analytic-engine/blob/dev/out/index.html)

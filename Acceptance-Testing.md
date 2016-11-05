@@ -3,12 +3,15 @@ This project utilize [chimp.js](https://chimp.readme.io/) since it allows us to 
 
 # Acceptance Test
 ## UC 1.1: Marking Failures. See the [file](https://github.com/CMPUT401Group/analytic-engine-app/blob/master/features/threshold-marking-spec.js) for implementation:
+
 Base Case:
+
 1. Login as admin.
 2. Go to threshold page.
 3. Ensure that "Threshold Patterns" is visible.
 
 Marking Failure:
+
 1. Login as admin.
 2. Go to threshold page.
 3. Go to /dashboard/db/analytic-engine-home-copy

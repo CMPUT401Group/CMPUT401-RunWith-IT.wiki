@@ -33,3 +33,13 @@ Provide a separate document that specifies your roles and assigned tasks.
 
 **Project Management [15/20]**
 * You still don't have a task assignment document. The Gantt chart doesn't show who's doing what.
+
+***
+
+## **Sprint 3 [100/100]**
+
+**Code, Documentation, and Testing [65/10/15]**
+
+**Project Managment [10/10]**
+
+* Please create a page for each sprint and list all the deliverables.

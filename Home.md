@@ -6,6 +6,5 @@ This is project is contributed to by Joey Andres, Sam Bao, Matt Dekinder, and Mi
 This project is using the following software:
 
 1. grafana, which is distributed under Apache 2.0 License.
-2. corrplot package a free and open source software, licensed under GPL.
-3. R-project for statistical analysis, licensed under GPL-3.
-4. Graphite, licensed under Apache 2.0.
+2. R-project for statistical analysis, licensed under GPL-3.
+3. Graphite, licensed under Apache 2.0.

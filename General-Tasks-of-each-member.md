@@ -3,3 +3,5 @@ Matt - I did much of the NodeJS backend development for covariance, correlation 
 Sam - I experimented with UI in Granfana by attempting to implement a plugin for Grafana which proved to be too time consuming. After that I set up my own webpage to call Matt's covariance, correlation and metric deviation backend. Also helped modify parts of matt's code to properly output onto my webpage   
 
 Joey - I setup the analytic-engine node app. Like sam said, we tried to develop for Grafana front-end but this proved to be time consuming. For instance, continous integration takes 5-6 minutes, thus getting some frontend result is very slow process (major core changes needs to be done for that). During reading week after discussion with Dean and Myrna, I implemented reinforcement learning utilizing my existing library.
+
+Mitchell - I assisted with some aspects of Nodejs backend where I could, worked on the development in R and NodeJS statistical options meant for increasing accuracy such as Normalization, Smoothing/removing of outliers, finding and reporting time stamps for local max and min. Some general planning, and writing up of documentation along side Matt.
